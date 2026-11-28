@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1959 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 40.00 800 Tm (Starling Bank) Tj
+1 0 0 1 40.00 789 Tm (Business Account Statement) Tj
+1 0 0 1 40.00 778 Tm (EXAMPLE TRADING LTD) Tj
+1 0 0 1 40.00 767 Tm (Sort code 60-83-71) Tj
+1 0 0 1 140.80 767 Tm (Account number 87654321) Tj
+1 0 0 1 40.00 756 Tm (Statement period 01/03/2026 to 31/03/2026) Tj
+1 0 0 1 40.00 734 Tm (DATE) Tj
+1 0 0 1 97.60 734 Tm (TYPE) Tj
+1 0 0 1 184.00 734 Tm (TRANSACTION) Tj
+1 0 0 1 414.40 734 Tm (IN) Tj
+1 0 0 1 467.20 734 Tm (OUT) Tj
+1 0 0 1 496.00 734 Tm (ACCOUNT BALANCE) Tj
+1 0 0 1 40.00 723 Tm (02/03/2026) Tj
+1 0 0 1 97.60 723 Tm (CARD) Tj
+1 0 0 1 184.00 723 Tm (COSTA COFFEE) Tj
+1 0 0 1 462.40 723 Tm (3.95) Tj
+1 0 0 1 539.20 723 Tm (636.17) Tj
+1 0 0 1 40.00 712 Tm (02/03/2026) Tj
+1 0 0 1 97.60 712 Tm (FASTER PAYMENT) Tj
+1 0 0 1 184.00 712 Tm (CLIENT CO LTD / INV-1042) Tj
+1 0 0 1 385.60 712 Tm (1,250.00) Tj
+1 0 0 1 529.60 712 Tm (1,886.17) Tj
+1 0 0 1 40.00 701 Tm (04/03/2026) Tj
+1 0 0 1 97.60 701 Tm (DIRECT DEBIT) Tj
+1 0 0 1 184.00 701 Tm (BRITISH GAS / 850012345) Tj
+1 0 0 1 457.60 701 Tm (62.40) Tj
+1 0 0 1 529.60 701 Tm (1,823.77) Tj
+1 0 0 1 40.00 690 Tm (09/03/2026) Tj
+1 0 0 1 97.60 690 Tm (ONLINE PAYMENT) Tj
+1 0 0 1 184.00 690 Tm (HMRC VAT / 123456789A00101) Tj
+1 0 0 1 452.80 690 Tm (480.00) Tj
+1 0 0 1 529.60 690 Tm (1,343.77) Tj
+1 0 0 1 40.00 679 Tm (12/03/2026) Tj
+1 0 0 1 97.60 679 Tm (CARD) Tj
+1 0 0 1 184.00 679 Tm (AMAZON WEB SERVICES) Tj
+1 0 0 1 457.60 679 Tm (18.72) Tj
+1 0 0 1 529.60 679 Tm (1,325.05) Tj
+1 0 0 1 40.00 668 Tm (18/03/2026) Tj
+1 0 0 1 97.60 668 Tm (FASTER PAYMENT) Tj
+1 0 0 1 184.00 668 Tm (BETA LLP / INV-1043) Tj
+1 0 0 1 395.20 668 Tm (975.50) Tj
+1 0 0 1 529.60 668 Tm (2,300.55) Tj
+1 0 0 1 40.00 657 Tm (31/03/2026) Tj
+1 0 0 1 97.60 657 Tm (INTEREST) Tj
+1 0 0 1 184.00 657 Tm (INTEREST EARNED) Tj
+1 0 0 1 404.80 657 Tm (0.84) Tj
+1 0 0 1 529.60 657 Tm (2,301.39) Tj
+1 0 0 1 40.00 635 Tm (Starling Bank Limited is registered in England and Wales \(No. 09092149\).) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000210 00000 n 
+0000002221 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2347
+%%EOF

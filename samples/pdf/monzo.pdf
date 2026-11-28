@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1916 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 40.00 800 Tm (Monzo Bank Limited) Tj
+1 0 0 1 40.00 789 Tm (Personal Account statement) Tj
+1 0 0 1 40.00 778 Tm (Jane Example) Tj
+1 0 0 1 40.00 767 Tm (Account number: 12345678) Tj
+1 0 0 1 236.80 767 Tm (Sort code: 04-00-04) Tj
+1 0 0 1 40.00 756 Tm (01/03/2026 - 31/03/2026) Tj
+1 0 0 1 40.00 734 Tm (Date) Tj
+1 0 0 1 107.20 734 Tm (Description) Tj
+1 0 0 1 366.40 734 Tm (\(GBP\) Amount) Tj
+1 0 0 1 448.00 734 Tm (\(GBP\) Balance) Tj
+1 0 0 1 40.00 723 Tm (01/03/2026) Tj
+1 0 0 1 107.20 723 Tm (Tesco Stores) Tj
+1 0 0 1 395.20 723 Tm (-23.45) Tj
+1 0 0 1 481.60 723 Tm (976.55) Tj
+1 0 0 1 40.00 712 Tm (02/03/2026) Tj
+1 0 0 1 107.20 712 Tm (ACME LTD) Tj
+1 0 0 1 385.60 712 Tm (2,450.00) Tj
+1 0 0 1 472.00 712 Tm (3,426.55) Tj
+1 0 0 1 107.20 701 Tm (Reference: SALARY MAR) Tj
+1 0 0 1 40.00 690 Tm (03/03/2026) Tj
+1 0 0 1 107.20 690 Tm (Landlord Properties Ltd) Tj
+1 0 0 1 380.80 690 Tm (-1,100.00) Tj
+1 0 0 1 472.00 690 Tm (2,326.55) Tj
+1 0 0 1 107.20 679 Tm (Reference: RENT MARCH) Tj
+1 0 0 1 40.00 668 Tm (05/03/2026) Tj
+1 0 0 1 107.20 668 Tm (Pret A Manger) Tj
+1 0 0 1 400.00 668 Tm (-6.80) Tj
+1 0 0 1 472.00 668 Tm (2,319.75) Tj
+1 0 0 1 40.00 657 Tm (08/03/2026) Tj
+1 0 0 1 107.20 657 Tm (Netflix) Tj
+1 0 0 1 395.20 657 Tm (-10.99) Tj
+1 0 0 1 472.00 657 Tm (2,308.76) Tj
+1 0 0 1 40.00 646 Tm (15/03/2026) Tj
+1 0 0 1 107.20 646 Tm (Octopus Energy) Tj
+1 0 0 1 395.20 646 Tm (-85.00) Tj
+1 0 0 1 472.00 646 Tm (2,223.76) Tj
+1 0 0 1 107.20 635 Tm (Reference: A-7F21C9) Tj
+1 0 0 1 40.00 624 Tm (20/03/2026) Tj
+1 0 0 1 107.20 624 Tm (Amazon) Tj
+1 0 0 1 400.00 624 Tm (15.99) Tj
+1 0 0 1 472.00 624 Tm (2,239.75) Tj
+1 0 0 1 40.00 613 Tm (28/03/2026) Tj
+1 0 0 1 107.20 613 Tm (TfL Travel Charge) Tj
+1 0 0 1 400.00 613 Tm (-3.10) Tj
+1 0 0 1 472.00 613 Tm (2,236.65) Tj
+1 0 0 1 40.00 591 Tm (Monzo Bank Limited is authorised by the Prudential Regulation Authority.) Tj
+1 0 0 1 40.00 580 Tm (Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000210 00000 n 
+0000002178 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2304
+%%EOF
