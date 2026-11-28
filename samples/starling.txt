@@ -1,0 +1,16 @@
+Starling Bank
+Business Account Statement
+EXAMPLE TRADING LTD
+Sort code 60-83-71   Account number 87654321
+Statement period 01/03/2026 to 31/03/2026
+
+DATE        TYPE              TRANSACTION                                     IN         OUT   ACCOUNT BALANCE
+02/03/2026  CARD              COSTA COFFEE                                              3.95            636.17
+02/03/2026  FASTER PAYMENT    CLIENT CO LTD / INV-1042                  1,250.00                      1,886.17
+04/03/2026  DIRECT DEBIT      BRITISH GAS / 850012345                                  62.40          1,823.77
+09/03/2026  ONLINE PAYMENT    HMRC VAT / 123456789A00101                              480.00          1,343.77
+12/03/2026  CARD              AMAZON WEB SERVICES                                      18.72          1,325.05
+18/03/2026  FASTER PAYMENT    BETA LLP / INV-1043                         975.50                      2,300.55
+31/03/2026  INTEREST          INTEREST EARNED                               0.84                      2,301.39
+
+Starling Bank Limited is registered in England and Wales (No. 09092149).

@@ -1,0 +1,21 @@
+Monzo Bank Limited
+Personal Account statement
+Jane Example
+Account number: 12345678                 Sort code: 04-00-04
+01/03/2026 - 31/03/2026
+
+Date          Description                                           (GBP) Amount     (GBP) Balance
+01/03/2026    Tesco Stores                                                -23.45            976.55
+02/03/2026    ACME LTD                                                  2,450.00          3,426.55
+              Reference: SALARY MAR
+03/03/2026    Landlord Properties Ltd                                  -1,100.00          2,326.55
+              Reference: RENT MARCH
+05/03/2026    Pret A Manger                                                -6.80          2,319.75
+08/03/2026    Netflix                                                     -10.99          2,308.76
+15/03/2026    Octopus Energy                                              -85.00          2,223.76
+              Reference: A-7F21C9
+20/03/2026    Amazon                                                       15.99          2,239.75
+28/03/2026    TfL Travel Charge                                            -3.10          2,236.65
+
+Monzo Bank Limited is authorised by the Prudential Regulation Authority.
+Page 1 of 1

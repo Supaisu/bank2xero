@@ -1,0 +1,36 @@
+Barclays Bank UK PLC
+Mr J Example
+Current Account   Sort Code 20-00-00   Account No 12345678
+1 Mar - 31 Mar 2026
+
+Your transactions
+Date    Description                                        Money out £    Money in £     Balance £
+        Start balance                                                                     1,520.40
+2 Mar   Card Payment to Sainsbury's S/Mkts                       45.20
+        On 01 Mar
+        Direct Debit to Thames Water                             32.50                    1,442.70
+        Ref: 7781234
+3 Mar   Received From Acme Ltd                                              2,100.00      3,542.70
+        Ref: Salary March
+6 Mar   Standing Order to J Smith                               400.00
+        Ref: Rent share
+        Card Payment to Uber *Trip                               14.60                    3,128.10
+        On 05 Mar
+
+Continued
+Barclays Bank UK PLC. Authorised by the Prudential Regulation Authority.
+Page 1
+
+Your transactions
+Date    Description                                        Money out £    Money in £     Balance £
+11 Mar  Bill Payment to Barclaycard                             250.00                    2,878.10
+        Ref: 4929 **** 1234
+19 Mar  Cash Machine Withdrawal at Barclays Islington            60.00                    2,818.10
+        On 19 Mar
+24 Mar  Transfer from Savings Acct                                            300.00      3,118.10
+        Ref: Top up
+30 Mar  Direct Debit to Vodafone Ltd                             42.00                    3,076.10
+        Ref: 7004118822
+        End balance                                                                       3,076.10
+
+Page 2

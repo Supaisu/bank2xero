@@ -1,0 +1,36 @@
+HSBC UK Bank plc
+Your HSBC Advance details
+MR J EXAMPLE
+Account Summary
+Sortcode 40-11-22   Account Number 11223344
+1 March to 31 March 2026
+
+Your Statement
+Date       Payment type and details                           Paid out       Paid in       Balance
+01 Mar 26  BALANCE BROUGHT FORWARD                                                        1,250.00
+02 Mar 26  DD   THAMES WATER
+                12345678901                                      32.50
+           VIS  SAINSBURYS S/MKTS
+                LONDON                                           45.20
+           CR   ACME LTD
+                SALARY                                                      2,100.00      3,272.30
+04 Mar 26  )))  PRET A MANGER
+                LONDON                                            6.80
+           BP   J SMITH
+                RENT SHARE                                      400.00                    2,865.50
+04 Mar 26  BALANCE CARRIED FORWARD                                                        2,865.50
+
+HSBC UK Bank plc. Registered in England and Wales.
+
+Your Statement
+Date       Payment type and details                           Paid out       Paid in       Balance
+04 Mar 26  BALANCE BROUGHT FORWARD                                                        2,865.50
+09 Mar 26  SO   SAVINGS POT
+                MONTHLY                                         200.00                    2,665.50
+16 Mar 26  ATM  CASH HSBC MAR16
+                ISLINGTON                                        50.00                    2,615.50
+23 Mar 26  CR   HMRC
+                TAX REFUND                                                    312.44      2,927.94
+30 Mar 26  DD   EE LIMITED
+                Q12345678                                        36.00                    2,891.94
+31 Mar 26  BALANCE CARRIED FORWARD                                                        2,891.94
