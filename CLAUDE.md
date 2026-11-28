@@ -27,7 +27,11 @@ Client-side web app that converts UK bank statement PDFs into Xero-ready CSVs
 - `samples/*.txt` + `*.expected.json` — **synthetic** statements made by
   `scripts/make-samples.mjs`. No real statement data in the repo; real PDFs go
   in `samples/private/` (gitignored).
-- `tests/` — Vitest
+- `tests/` — Vitest. `pdf.test.ts` runs `samples/pdf/*.pdf` (made by
+  `scripts/make-sample-pdfs.mjs`) through pdf.js end to end; `vitest.config.ts`
+  aliases pdf.js to its legacy build for Node.
+- `README.md` holds the user-facing "Adding a new bank" guide. Keep it in sync
+  with `TableConfig`.
 
 ## Parser conventions
 
